@@ -1,0 +1,9 @@
+name: UARFixer
+version: '$version'
+
+main: me.autom.uarfixer.UARFixerPlugin
+api-version: '26.1.2'
+load: STARTUP
+loadbefore: [UltimateAutoRestart]
+
+authors: [ Autom ]
